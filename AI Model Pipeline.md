@@ -7,7 +7,7 @@ Briefly:
 3. In the current PyTorch model, we believe it's trained on only the image data, so it results in a very huge model size of 8mb, which cannot fit much hardware. However, if we use the proposed AI model, we can train it on 3d coordinates instead of raw image data, which will give us a few technical advantages, including a smaller AI model size that could potentially fit on the hardware we have.
 
 See the diagram below:
-![AI Model Pipeline Explanation Diagram](./assets/AI%20Model%20Pipeline%20Explanation%20Diagram_compressed_page-0001.jpg)
+![AI Model Pipeline Explanation Diagram](./assets/AI%20Model%20Pipeline%20Explanation%20Diagram.jpg)
 
 Notes:
 
