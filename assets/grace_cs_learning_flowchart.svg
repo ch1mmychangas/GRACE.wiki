@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 790 930" role="img" aria-label="GRACE CS learning roadmap flowchart" font-family="anthropic-sans, Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title>GRACE CS roadmap: parallel lanes, gates, and what to learn</title>
+<desc>Four lanes start in parallel: gesture control system, AI model, firmware foundation, and controls plus bench. Gate 1 (firmware foundation and bench) unlocks motor commands; Gate 2 (motor commands working) unlocks the presets chain and, together with the optimized model and the Limelight-to-ESP32 link, the gesture-to-motor map. Everything converges on integration and testing. Each box lists its learning issues (L01 to L28).</desc>
+<defs>
+<marker id="arrowG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#878787" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="arrowA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#BA7517" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect x="0" y="0" width="790" height="930" fill="#FFFFFF"/>
+<text x="20" y="22" font-size="15" font-weight="600" fill="#1a1a1a" text-anchor="start" dominant-baseline="central">GRACE CS roadmap: parallel lanes, gates, and what to learn</text>
+<text x="20" y="43" font-size="11.5" font-weight="400" fill="#5E5E5E" text-anchor="start" dominant-baseline="central">Lxx = learning issue. Learning for every box can start today; arrows only show what building waits on.</text>
+<text x="105.0" y="66" font-size="10.5" font-weight="600" fill="#534AB7" text-anchor="middle" dominant-baseline="central" letter-spacing="0.8">GESTURE CONTROL SYSTEM</text>
+<text x="295.0" y="66" font-size="10.5" font-weight="600" fill="#534AB7" text-anchor="middle" dominant-baseline="central" letter-spacing="0.8">AI MODEL</text>
+<text x="485.0" y="66" font-size="10.5" font-weight="600" fill="#0F6E56" text-anchor="middle" dominant-baseline="central" letter-spacing="0.8">FIRMWARE FOUNDATION</text>
+<text x="675.0" y="66" font-size="10.5" font-weight="600" fill="#0F6E56" text-anchor="middle" dominant-baseline="central" letter-spacing="0.8">CONTROLS + BENCH</text>
+<path d="M105.0 140 L105.0 162" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<path d="M190 109.0 L200 109.0 L200 193.0 L210 193.0" fill="none" stroke="#BA7517" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+<path d="M190 277.0 L200 277.0 L200 645 L210 645" fill="none" stroke="#BA7517" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+<path d="M20 193.0 L10 193.0 L10 826 L20 826" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<path d="M380 109.0 L390 109.0 L390 277.0 L380 277.0" fill="none" stroke="#BA7517" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+<path d="M295.0 224 L295.0 246" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<path d="M295.0 308 L295.0 624" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<path d="M485.0 140 L485.0 162" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<path d="M485.0 224 L485.0 246" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<path d="M485.0 308 L485.0 332" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<path d="M675.0 224 L675.0 332" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<path d="M760 109.0 L775 109.0 L775 509.0 L760 509.0" fill="none" stroke="#BA7517" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+<path d="M485.0 362 L485.0 394" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<path d="M675.0 362 L675.0 394" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<path d="M675.0 456 L675.0 478" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<path d="M485.0 456 L485.0 564" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<path d="M675.0 540 L675.0 564" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<path d="M400 579.0 L390 579.0 L390 666 L380 666" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<path d="M485.0 594 L485.0 624" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<path d="M570 655.0 L590 655.0" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<path d="M675.0 686 L675.0 697 L485.0 697 L485.0 708" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<path d="M570 739.0 L590 739.0" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<path d="M295.0 686 L295.0 796" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<path d="M675.0 770 L675.0 796" fill="none" stroke="#878787" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+<rect x="20" y="78" width="170" height="62" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.6"/>
+<text x="105.0" y="97" font-size="13" font-weight="500" fill="#3C3489" text-anchor="middle" dominant-baseline="central">GCS architecture</text>
+<text x="105.0" y="114" font-size="11" font-weight="400" fill="#534AB7" text-anchor="middle" dominant-baseline="central">Gesture vocabulary</text>
+<text x="105.0" y="130" font-size="10.5" font-weight="500" fill="#3C3489" text-anchor="middle" dominant-baseline="central" letter-spacing="0.2">Learn: L01</text>
+<rect x="20" y="162" width="170" height="62" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.6"/>
+<text x="105.0" y="181" font-size="13" font-weight="500" fill="#3C3489" text-anchor="middle" dominant-baseline="central">GCS test criteria</text>
+<text x="105.0" y="198" font-size="11" font-weight="400" fill="#534AB7" text-anchor="middle" dominant-baseline="central">Define acceptable</text>
+<text x="105.0" y="214" font-size="10.5" font-weight="500" fill="#3C3489" text-anchor="middle" dominant-baseline="central" letter-spacing="0.2">Learn: L02 · L03</text>
+<rect x="20" y="246" width="170" height="62" rx="6" fill="#EEEDFE" stroke="#BA7517" stroke-width="1.5"/>
+<text x="105.0" y="265" font-size="13" font-weight="500" fill="#3C3489" text-anchor="middle" dominant-baseline="central">Limelight → ESP32 link</text>
+<text x="105.0" y="282" font-size="11" font-weight="400" fill="#534AB7" text-anchor="middle" dominant-baseline="central">Interface contract</text>
+<text x="105.0" y="298" font-size="10.5" font-weight="500" fill="#3C3489" text-anchor="middle" dominant-baseline="central" letter-spacing="0.2">Learn: L04</text>
+<text x="182" y="299" font-size="8" font-weight="700" fill="#BA7517" text-anchor="end" dominant-baseline="central" letter-spacing="0.6">NEW</text>
+<rect x="210" y="78" width="170" height="62" rx="6" fill="#EEEDFE" stroke="#BA7517" stroke-width="1.5"/>
+<text x="295.0" y="97" font-size="13" font-weight="500" fill="#3C3489" text-anchor="middle" dominant-baseline="central">Limelight feasibility</text>
+<text x="295.0" y="114" font-size="11" font-weight="400" fill="#534AB7" text-anchor="middle" dominant-baseline="central">What can run on it?</text>
+<text x="295.0" y="130" font-size="10.5" font-weight="500" fill="#3C3489" text-anchor="middle" dominant-baseline="central" letter-spacing="0.2">Learn: L05</text>
+<text x="372" y="131" font-size="8" font-weight="700" fill="#BA7517" text-anchor="end" dominant-baseline="central" letter-spacing="0.6">NEW</text>
+<rect x="210" y="162" width="170" height="62" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.6"/>
+<text x="295.0" y="181" font-size="13" font-weight="500" fill="#3C3489" text-anchor="middle" dominant-baseline="central">Landmark model</text>
+<text x="295.0" y="198" font-size="11" font-weight="400" fill="#534AB7" text-anchor="middle" dominant-baseline="central">Train on x,y,z inputs</text>
+<text x="295.0" y="214" font-size="10.5" font-weight="500" fill="#3C3489" text-anchor="middle" dominant-baseline="central" letter-spacing="0.2">Learn: L06 · L07 · L08</text>
+<rect x="210" y="246" width="170" height="62" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.6"/>
+<text x="295.0" y="265" font-size="13" font-weight="500" fill="#3C3489" text-anchor="middle" dominant-baseline="central">Optimize for 30 fps</text>
+<text x="295.0" y="282" font-size="11" font-weight="400" fill="#534AB7" text-anchor="middle" dominant-baseline="central">Measure, then shrink</text>
+<text x="295.0" y="298" font-size="10.5" font-weight="500" fill="#3C3489" text-anchor="middle" dominant-baseline="central" letter-spacing="0.2">Learn: L09 · L10</text>
+<rect x="400" y="78" width="170" height="62" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.6"/>
+<text x="485.0" y="97" font-size="13" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central">Firmware architecture</text>
+<text x="485.0" y="114" font-size="11" font-weight="400" fill="#0F6E56" text-anchor="middle" dominant-baseline="central">setup/loop diagram</text>
+<text x="485.0" y="130" font-size="10.5" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central" letter-spacing="0.2">Learn: L12 · L13</text>
+<rect x="400" y="162" width="170" height="62" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.6"/>
+<text x="485.0" y="181" font-size="13" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central">C++ adapter pattern</text>
+<text x="485.0" y="198" font-size="11" font-weight="400" fill="#0F6E56" text-anchor="middle" dominant-baseline="central">Hardware interfaces</text>
+<text x="485.0" y="214" font-size="10.5" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central" letter-spacing="0.2">Learn: L14</text>
+<rect x="400" y="246" width="170" height="62" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.6"/>
+<text x="485.0" y="265" font-size="13" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central">I2C driver interface</text>
+<text x="485.0" y="282" font-size="11" font-weight="400" fill="#0F6E56" text-anchor="middle" dominant-baseline="central">Sensor communication</text>
+<text x="485.0" y="298" font-size="10.5" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central" letter-spacing="0.2">Learn: L15</text>
+<rect x="590" y="78" width="170" height="62" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.6" stroke-dasharray="4 3"/>
+<text x="675.0" y="97" font-size="13" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central">PID research</text>
+<text x="675.0" y="114" font-size="11" font-weight="400" fill="#0F6E56" text-anchor="middle" dominant-baseline="central">Docs only, start anytime</text>
+<text x="675.0" y="130" font-size="10.5" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central" letter-spacing="0.2">Learn: L16 · L17</text>
+<rect x="590" y="162" width="170" height="62" rx="6" fill="#EFEFEF" stroke="#5E5E5E" stroke-width="0.6" stroke-dasharray="4 3"/>
+<text x="675.0" y="181" font-size="13" font-weight="500" fill="#444444" text-anchor="middle" dominant-baseline="central">Test bench</text>
+<text x="675.0" y="198" font-size="11" font-weight="400" fill="#5E5E5E" text-anchor="middle" dominant-baseline="central">Hardware team (Trevor)</text>
+<text x="675.0" y="214" font-size="10.5" font-weight="500" fill="#444444" text-anchor="middle" dominant-baseline="central" letter-spacing="0.2">Tracked as X01</text>
+<rect x="400" y="332" width="360" height="30" rx="6" fill="#EFEFEF" stroke="#5E5E5E" stroke-width="0.6"/>
+<text x="580.0" y="347.0" font-size="12.5" font-weight="500" fill="#444444" text-anchor="middle" dominant-baseline="central">Gate 1: firmware foundation done + bench ready</text>
+<rect x="400" y="394" width="170" height="62" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.6"/>
+<text x="485.0" y="413" font-size="13" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central">ToF anti-collision</text>
+<text x="485.0" y="430" font-size="11" font-weight="400" fill="#0F6E56" text-anchor="middle" dominant-baseline="central">Halt on obstacle</text>
+<text x="485.0" y="446" font-size="10.5" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central" letter-spacing="0.2">Learn: L18 · L19</text>
+<rect x="590" y="394" width="170" height="62" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.6"/>
+<text x="675.0" y="413" font-size="13" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central">Axis limits + motion</text>
+<text x="675.0" y="430" font-size="11" font-weight="400" fill="#0F6E56" text-anchor="middle" dominant-baseline="central">Pot + limit switches</text>
+<text x="675.0" y="446" font-size="10.5" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central" letter-spacing="0.2">Learn: L20 · L21 · L22</text>
+<rect x="590" y="478" width="170" height="62" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.6"/>
+<text x="675.0" y="497" font-size="13" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central">Smoothing + PID</text>
+<text x="675.0" y="514" font-size="11" font-weight="400" fill="#0F6E56" text-anchor="middle" dominant-baseline="central">Closed-loop control</text>
+<text x="675.0" y="530" font-size="10.5" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central" letter-spacing="0.2">Learn: L23</text>
+<rect x="400" y="564" width="360" height="30" rx="6" fill="#EFEFEF" stroke="#5E5E5E" stroke-width="0.6"/>
+<text x="580.0" y="579.0" font-size="12.5" font-weight="500" fill="#444444" text-anchor="middle" dominant-baseline="central">Gate 2: motor commands working</text>
+<rect x="210" y="624" width="170" height="62" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.6"/>
+<text x="295.0" y="643" font-size="13" font-weight="500" fill="#3C3489" text-anchor="middle" dominant-baseline="central">Gesture-to-motor map</text>
+<text x="295.0" y="660" font-size="11" font-weight="400" fill="#534AB7" text-anchor="middle" dominant-baseline="central">Model output to commands</text>
+<text x="295.0" y="676" font-size="10.5" font-weight="500" fill="#3C3489" text-anchor="middle" dominant-baseline="central" letter-spacing="0.2">Learn: L11</text>
+<rect x="400" y="624" width="170" height="62" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.6"/>
+<text x="485.0" y="643" font-size="13" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central">Start-up preset</text>
+<text x="485.0" y="660" font-size="11" font-weight="400" fill="#0F6E56" text-anchor="middle" dominant-baseline="central">Calibrate, default pose</text>
+<text x="485.0" y="676" font-size="10.5" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central" letter-spacing="0.2">Learn: L24</text>
+<rect x="590" y="624" width="170" height="62" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.6"/>
+<text x="675.0" y="643" font-size="13" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central">Save + load presets</text>
+<text x="675.0" y="660" font-size="11" font-weight="400" fill="#0F6E56" text-anchor="middle" dominant-baseline="central">STO / RCL, 3 slots</text>
+<text x="675.0" y="676" font-size="10.5" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central" letter-spacing="0.2">Learn: L25</text>
+<rect x="400" y="708" width="170" height="62" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.6"/>
+<text x="485.0" y="727" font-size="13" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central">Preset menu + display</text>
+<text x="485.0" y="744" font-size="11" font-weight="400" fill="#0F6E56" text-anchor="middle" dominant-baseline="central">Choose preset, show plane</text>
+<text x="485.0" y="760" font-size="10.5" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central" letter-spacing="0.2">Learn: L26</text>
+<rect x="590" y="708" width="170" height="62" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.6"/>
+<text x="675.0" y="727" font-size="13" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central">Preset safety</text>
+<text x="675.0" y="744" font-size="11" font-weight="400" fill="#0F6E56" text-anchor="middle" dominant-baseline="central">Halt, error, retry</text>
+<text x="675.0" y="760" font-size="10.5" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central" letter-spacing="0.2">Learn: L27</text>
+<rect x="20" y="796" width="740" height="56" rx="6" fill="#EFEFEF" stroke="#5E5E5E" stroke-width="0.6"/>
+<text x="390" y="815" font-size="14" font-weight="500" fill="#444444" text-anchor="middle" dominant-baseline="central">Integration + testing</text>
+<text x="390" y="834" font-size="11.5" font-weight="400" fill="#5E5E5E" text-anchor="middle" dominant-baseline="central">Gesture-to-motion pipeline vs GCS criteria  ·  Learn: L28</text>
+<text x="20" y="400" font-size="10.5" font-weight="700" fill="#5E5E5E" text-anchor="start" dominant-baseline="central" letter-spacing="0.8">PHASE 2</text>
+<text x="20" y="418" font-size="11" font-weight="400" fill="#5E5E5E" text-anchor="start" dominant-baseline="central">The gesture and AI lanes</text>
+<text x="20" y="434" font-size="11" font-weight="400" fill="#5E5E5E" text-anchor="start" dominant-baseline="central">keep going. They never</text>
+<text x="20" y="450" font-size="11" font-weight="400" fill="#5E5E5E" text-anchor="start" dominant-baseline="central">wait for Gate 1.</text>
+<text x="20" y="630" font-size="10.5" font-weight="700" fill="#5E5E5E" text-anchor="start" dominant-baseline="central" letter-spacing="0.8">PHASE 3</text>
+<text x="20" y="648" font-size="11" font-weight="400" fill="#5E5E5E" text-anchor="start" dominant-baseline="central">Mapping waits for the AI</text>
+<text x="20" y="664" font-size="11" font-weight="400" fill="#5E5E5E" text-anchor="start" dominant-baseline="central">lane, the link and Gate 2.</text>
+<text x="20" y="680" font-size="11" font-weight="400" fill="#5E5E5E" text-anchor="start" dominant-baseline="central">Presets wait for Gate 2.</text>
+<rect x="20" y="878" width="12" height="12" rx="2" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.6"/>
+<text x="38" y="884" font-size="11" font-weight="400" fill="#515151" text-anchor="start" dominant-baseline="central">Gesture + AI work</text>
+<rect x="160" y="878" width="12" height="12" rx="2" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.6"/>
+<text x="178" y="884" font-size="11" font-weight="400" fill="#515151" text-anchor="start" dominant-baseline="central">Firmware work</text>
+<rect x="282" y="878" width="12" height="12" rx="2" fill="#EFEFEF" stroke="#5E5E5E" stroke-width="0.6" stroke-dasharray="3 2"/>
+<text x="300" y="884" font-size="11" font-weight="400" fill="#515151" text-anchor="start" dominant-baseline="central">Dashed: outside CS or docs only</text>
+<rect x="490" y="878" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#BA7517" stroke-width="1.5"/>
+<path d="M560 884 L582 884" stroke="#BA7517" stroke-width="1.6" marker-end="url(#arrowA)"/>
+<text x="508" y="884" font-size="11" font-weight="400" fill="#515151" text-anchor="start" dominant-baseline="central">New box</text>
+<text x="588" y="884" font-size="11" font-weight="400" fill="#515151" text-anchor="start" dominant-baseline="central">New or changed arrow vs v1</text>
+<text x="20" y="908" font-size="11" font-weight="400" fill="#5E5E5E" text-anchor="start" dominant-baseline="central">Each Lxx is a GitHub sub-issue under its box's TODO issue. Phases match the GitHub milestones; a box waits only on the arrows into it.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplZTRlNWQ5YS00ODc5LTRhODEtOGYwNS1iMDFjN2ZjNGU5ZjQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNiiz1kgQoKk9A82luX++P4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplYTNjMDM2My02ZDYyLTQ3NjAtOTE4YS1iZmVmMmEzMjI1YzdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoaospFe91dHF/Toozcw2RXAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggylM44aFjI5lreuNEjW2bgix/w2IZzh42Y0YH7bOoGBekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIBHQxsKrn9PvzacI1T1ieEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDdCnqrvdBHiKqlHhd/1GgehCX0RIoe7gVg1f1kk5Z3WZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVBrZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmVlNGU1ZDlhLTQ4NzktNGE4MS04ZjA1LWIwMWM3ZmM0ZTlmNC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmZiNTAzMGIzLTBkNGYtNGQxMS04MDRkLThhNGQ4YzRkOGU0NnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDKUzjhoWMjmWt640SNbZuCLH/DYhnOHjZjRgfts6gYF6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggqaejR6l2OpKvgdUZCdjL9mqNUbj7XAd56HN3mOvZLcqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggS6+RU9keyPzFJedyEwKtenU2+MxVZxeq8/3pY+qRdJd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKvyEoOfoQMfRv/z50ZnHTaLOpefDYYA5ABeR7BtY2YbhFn4zDoZNGaLhidqlGK8NhPum9xS8HBW71hFICCX7AI=</c2pa:manifest></metadata></svg>
